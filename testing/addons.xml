@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <addons>
-<addon id="plugin.video.primeinterface" name="Smooth Prime" version="0.2.74" provider-name="AgreeWithScotty">
+<addon id="plugin.video.primeinterface" name="Smooth Prime" version="0.2.75" provider-name="AgreeWithScotty">
   <requires>
     <import addon="xbmc.python" version="3.0.1" />
     <import addon="script.module.inputstreamhelper" version="0.8.6" />
@@ -21,7 +21,7 @@
     <summary lang="en_GB">Smooth Prime: Prime Video in the Aurora Cinema interface</summary>
     <description lang="en_GB">Smooth Prime is maintained by AgreeWithScotty. Catalog, account authentication, HTTPS transport, media resources, Widevine license relay, subtitles and playback lifecycle use independently written implementations. The dedicated Aurora interface is adapted from Scott's SmoothFlix. Not affiliated with Amazon. See NOTICE.md for asset and dependency licenses.</description>
     <disclaimer lang="en_GB">Uses your own Amazon account and Kodi InputStream Adaptive with Widevine. Not affiliated with Amazon.</disclaimer>
-    <news>0.2.74[CR]- Hold Windows desktop display timing from before the native player opens through Stop, in fullscreen and windowed Kodi; restore the original refresh policy afterward.[CR]- Keep the display lease alive during DRM startup and asynchronous startup cancellation, preserve manual changes and recover interrupted older/newer setting journals.[CR]- Automatically trace actual Windows output timing and color across playback and Stop without requesting output changes or blocking cleanup.[CR]- Remove stale/redundant season headings above cards; retain the multi-season picker as Change season.[CR]- Preserve HD stream resolution, genuine HDCP, persistent pinned Chrome, regional data, Watchlist, season artwork and episode progress fixes.</news>
+    <news>0.2.75[CR]- Release decoder/CDM endpoints and request normal Chrome utility shutdown before a bounded forced-termination fallback.[CR]- Verify genuine HD decoding and natural Chrome exit with the updated owned helper; preserve the pinned persistent Google runtime and stock Kodi playback route.[CR]- Remove the ineffective refresh-policy override, preserve configured native cadence, and retain recovery for interrupted older setting leases.[CR]- Automatically capture redacted structural Kodi video/audio lifecycle events, audio configuration and Windows output timing/color with correlated clocks.[CR]- Retain season heading cleanup, own-season artwork, episode viewing state, Watchlist, regional retrieval and accumulated HD fixes.</news>
   </extension>
 </addon>
 <addon id="repository.scottywins.testing" name="ScottyWins Testing" version="1.0.1" provider-name="Scott">
