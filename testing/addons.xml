@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <addons>
-<addon id="plugin.video.primeinterface" name="Smooth Prime" version="0.2.79" provider-name="AgreeWithScotty">
+<addon id="plugin.video.primeinterface" name="Smooth Prime" version="0.2.81" provider-name="AgreeWithScotty">
   <requires>
     <import addon="xbmc.python" version="3.0.1" />
     <import addon="script.module.inputstreamhelper" version="0.8.6" />
@@ -21,7 +21,7 @@
     <summary lang="en_GB">Smooth Prime: Prime Video in the Aurora Cinema interface</summary>
     <description lang="en_GB">Smooth Prime is maintained by AgreeWithScotty. Catalog, account authentication, HTTPS transport, media resources, Widevine license relay, subtitles and playback lifecycle use independently written implementations. The dedicated Aurora interface is adapted from Scott's SmoothFlix. Not affiliated with Amazon. See NOTICE.md for asset and dependency licenses.</description>
     <disclaimer lang="en_GB">Uses your own Amazon account and Kodi InputStream Adaptive with Widevine. Not affiliated with Amazon.</disclaimer>
-    <news>0.2.79[CR]- Open the interface without waiting for genre artwork; continue original-quality artwork loading in the background.[CR]- Remove the long launch-cover closing animation and close the exact owned dialog; clear startup overlays on reactivation.[CR]- On each version change, clear derived add-on data and reset non-login preferences while preserving saved sign-in and downloaded Chrome.[CR]- Preserve Chrome verification metadata, rebuild adapter/cache data, and defer cleanup during active playback, interface or sign-in.[CR]- Discard unusable cached artwork headers and record redacted startup, update-cleanup and retry outcomes.[CR]- Use the release channel for update checks and keep public repository feeds separate from development installers.</news>
+    <news>0.2.81[CR]- Add Add to Watchlist and Remove from Watchlist to each title's card menu, including the containing show/season for episode cards.[CR]- Use Amazon's fresh selected-title control and verify membership after changes; refresh Watchlist and discard responses from before an edit.[CR]- Accept Amazon playlists containing a startup Card and one Main feature, fixing the real Neagley episode response without changing the HD stream URLs.[CR]- Record Watchlist request/verification outcomes, cache revisions and selected playback playlist structure with redacted diagnostics.</news>
   </extension>
 </addon>
 <addon id="repository.scottywins.testing" name="ScottyWins Testing" version="1.0.1" provider-name="Scott">
