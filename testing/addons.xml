@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <addons>
-<addon id="plugin.video.primeinterface" name="Smooth Prime" version="0.2.85" provider-name="AgreeWithScotty">
+<addon id="plugin.video.primeinterface" name="Smooth Prime" version="0.2.87" provider-name="AgreeWithScotty">
   <requires>
     <import addon="xbmc.python" version="3.0.1" />
     <import addon="script.module.inputstreamhelper" version="0.8.6" />
@@ -21,7 +21,7 @@
     <summary lang="en_GB">Smooth Prime: Prime Video in the Aurora Cinema interface</summary>
     <description lang="en_GB">Smooth Prime is maintained by AgreeWithScotty. Catalog, account authentication, HTTPS transport, media resources, Widevine license relay, subtitles and playback lifecycle use independently written implementations. The dedicated Aurora interface is adapted from Scott's SmoothFlix. Not affiliated with Amazon. See NOTICE.md for asset and dependency licenses.</description>
     <disclaimer lang="en_GB">Uses your own Amazon account and Kodi InputStream Adaptive with Widevine. Not affiliated with Amazon.</disclaimer>
-    <news>0.2.85[CR]- Follow Amazon's declared trusted sign-in link when a signed-out landing page appears before the email form, instead of stopping with the next-sign-in-step error.[CR]- Resolve relative authentication links against the actual regional response address; retain strict HTTPS/host/return-route checks and bounded navigation.[CR]- Limit parallel catalog, genre and original-artwork work on positively identified Raspberry Pi 3 devices, retaining separate interactive request lanes.[CR]- Record sign-in navigation outcomes and detected device/memory/worker budgets without adding video or artwork quality caps.[CR]- Preserve all existing native Kodi playback, original-quality artwork, Watchlist, regional, replay and cache-priority fixes.</news>
+    <news>0.2.87[CR]- Share the exact Prime storefront response and persistent connection reader between Movies and TV instead of fetching and parsing that page twice.[CR]- Restore account-owned genre cards before navigation; reuse current loaded pages, paging and selection on return visits without a forced network refresh.[CR]- Open Watchlist directly and retain its confirmed regional entry route; show existing cards immediately while validating current membership on every visit, with bounded My Stuff rediscovery when needed.[CR]- Parse only possible title records, reuse decoded documents for paging and resolve both genre media links in one pass while retaining translated typed-shelf fallbacks.[CR]- Prioritize visible content thumbnails before adjacent hero images and warm focused/nearby content on bounded independent lanes. Preserve original quality, region/account safeguards and native playback.</news>
   </extension>
 </addon>
 <addon id="repository.scottywins.testing" name="ScottyWins Testing" version="1.0.1" provider-name="Scott">
